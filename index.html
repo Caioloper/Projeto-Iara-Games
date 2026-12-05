@@ -14,361 +14,587 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Orbitron:wght@700;900&display=swap" rel="stylesheet">
 
-    <title>Projeto Iara Games</title>
+    <title>Iara Games — Jogos criados no Brasil</title>
 </head>
 <body>
+    <a class="skip-link" href="#main-content">Pular para o conteúdo principal</a>
     <div class="page-shell">
-    <header class="header">
-        <nav class="navegacao navbar navbar-expand-lg container-xxl" aria-label="Navegação principal">
-            <div class="container-header">
-                <a class="container-logo" href="./index.html" aria-label="Iara Games, página inicial">
-                    <img src="./assets/imagens/logo_principal.png" alt="Logo Iara Games">
-                </a>
-                <button class="navbar-toggler header-menu-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#main-navigation" aria-controls="main-navigation" aria-expanded="false" aria-label="Alternar menu de navegação">
-                    <i class="bi bi-list" aria-hidden="true"></i>
-                </button>
-            </div>
-            <div class="nav-links collapse navbar-collapse" id="main-navigation">
-                    <button class="btn-ghost"><i class="bi bi-controller" aria-hidden="true"></i> Game Zone</button>
-                    <button class="btn-ghost"><i class="bi bi-code-slash" aria-hidden="true"></i> Dev Zone</button>
-                    <a class="btn-ghost" href="./suporte.html" aria-label="Suporte">Suporte</a>
+        <header class="header">
+            <nav class="navegacao navbar navbar-expand-lg container-xxl" aria-label="Navegação principal">
+                <div class="container-header">
+                    <a class="container-logo" href="./index.html" aria-label="Iara Games, página inicial">
+                        <img src="./assets/imagens/logo_principal.png" alt="Logo Iara Games">
+                    </a>
+                    <button class="navbar-toggler header-menu-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#main-navigation" aria-controls="main-navigation" aria-expanded="false" aria-label="Alternar menu de navegação">
+                        <i class="bi bi-list" aria-hidden="true"></i>
+                    </button>
+                </div>
+                <div class="nav-links collapse navbar-collapse" id="main-navigation">
+                    <a class="btn-ghost" href="#genres"><i class="bi bi-controller" aria-hidden="true"></i> Game Zone <i class="bi bi-chevron-down nav-dropdown-indicator" aria-hidden="true"></i></a>
+                    <a class="btn-ghost" href="./em_desenvolvimento.html"><i class="bi bi-code-slash" aria-hidden="true"></i> Dev Zone <i class="bi bi-chevron-down nav-dropdown-indicator" aria-hidden="true"></i></a>
+                    <a class="btn-ghost" href="./suporte.html">Suporte</a>
+                    <form class="header-search" id="header-search-form" role="search" aria-label="Buscar jogo na loja">
+                        <label class="visually-hidden" for="header-search-input">Buscar jogo</label>
+                        <input
+                            class="header-search-input"
+                            id="header-search-input"
+                            type="search"
+                            placeholder="Buscar jogo..."
+                            autocomplete="off"
+                        >
+                        <button class="header-search-btn" type="submit" aria-label="Buscar jogo">
+                            <i class="bi bi-search" aria-hidden="true"></i>
+                        </button>
+                    </form>
                     <a class="btn-ghost mobile-menu-item" href="./em_desenvolvimento.html"><i class="bi bi-shop" aria-hidden="true"></i> Loja</a>
                     <a class="btn-ghost mobile-menu-item" href="./login.html"><i class="bi bi-box-arrow-in-right" aria-hidden="true"></i> Login</a>
                     <a class="btn-ghost mobile-menu-item" href="./criar_conta.html"><i class="bi bi-person-plus" aria-hidden="true"></i> Criar conta</a>
-            </div>
-            <div class="header-actions">
-                <a class="icon-button" href="./em_desenvolvimento.html" aria-label="Carrinho de compras">
-                    <i class="bi bi-cart" aria-hidden="true"></i>
-                </a>
-                <div class="dropdown">
-                    <button class="icon-button dropdown-toggle account-menu-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Abrir menu da conta">
-                        <i class="bi bi-person" aria-hidden="true"></i>
-                    </button>
-                    <ul class="dropdown-menu dropdown-menu-end account-menu">
-                        <li><a class="dropdown-item" href="./login.html">Login</a></li>
-                        <li><a class="dropdown-item" href="./criar_conta.html">Criar conta</a></li>
+                </div>
+                <div class="header-actions">
+                    <a class="icon-button" href="./em_desenvolvimento.html" aria-label="Carrinho de compras">
+                        <i class="bi bi-cart" aria-hidden="true"></i>
+                    </a>
+                    <div class="dropdown">
+                        <button class="icon-button dropdown-toggle account-menu-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Abrir menu da conta">
+                            <i class="bi bi-person" aria-hidden="true"></i>
+                        </button>
+                        <ul class="dropdown-menu dropdown-menu-end account-menu">
+                            <li><a class="dropdown-item" href="./login.html">Login</a></li>
+                            <li><a class="dropdown-item" href="./criar_conta.html">Criar conta</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <main id="main-content">
+            <section class="hero" data-theme="dawn" aria-labelledby="hero-title">
+                <div class="hero-night-background" aria-hidden="true"></div>
+                <button class="btn-ghost hero-theme-toggle" type="button" aria-label="Alternar para o anoitecer" aria-pressed="false">
+                    <i class="bi bi-moon" aria-hidden="true"></i>
+                    <span data-theme-label>Ver anoitecer</span>
+                </button>
+
+                <div class="hero-content">
+                    <p class="hero-kicker">
+                        <img src="./assets/imagens/flag_brasil.svg" alt="" width="20" height="14" aria-hidden="true">
+                        <span>Plataforma 100% brasileira de games</span>
+                    </p>
+                    <h1 id="hero-title" class="hero-title">MERGULHE NOS JOGOS BRASILEIROS</h1>
+                    <p class="hero-description">
+                        Descubra, compare e compre jogos criados por estúdios nacionais — em reais, com curadoria dedicada e suporte na sua língua.
+                    </p>
+                    <div class="hero-actions">
+                        <a class="btn-primary hero-cta" href="#catalog">
+                            Explorar jogos
+                            <i class="bi bi-arrow-right" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-scroll-cue" aria-hidden="true">
+                    <span class="hero-scroll-cue-time">0 M</span>
+                    <i class="bi bi-arrow-down"></i>
+                </div>
+            </section>
+
+            <section id="genres" class="section-band section-band--deep section-band--genres section-with-bubble" aria-labelledby="genres-title">
+                <div class="section-inner generos">
+                    <header class="section-header">
+                        <div class="section-heading-group">
+                            <p class="section-depth">12 M · Zona iluminada</p>
+                            <h2 id="genres-title">Por onde você quer explorar?</h2>
+                            <p class="section-description">Escolha um gênero para ir direto aos títulos que combinam com o seu jeito de jogar.</p>
+                        </div>
+                    </header>
+                    <ul class="generos-lista row g-3">
+                        <li class="col-6 col-sm-4 col-lg-2">
+                            <button class="genre-card" type="button" data-genre-shortcut="acao">
+                                <img class="genre-card-image" src="./assets/imagens/jogo_acao_destaque.jpeg" alt="" aria-hidden="true">
+                                <span class="genre-card-content">
+                                    <span class="genre-icon"><i class="bi bi-controller" aria-hidden="true"></i></span>
+                                    <span class="genre-card-footer">
+                                        <span class="genre-label">Ação</span>
+                                        <i class="bi bi-arrow-right genre-arrow" aria-hidden="true"></i>
+                                    </span>
+                                </span>
+                            </button>
+                        </li>
+                        <li class="col-6 col-sm-4 col-lg-2">
+                            <button class="genre-card" type="button" data-genre-shortcut="rpg">
+                                <img class="genre-card-image" src="./assets/imagens/jogo_rpg.jpeg" alt="" aria-hidden="true">
+                                <span class="genre-card-content">
+                                    <span class="genre-icon"><i class="bi bi-shield-shaded" aria-hidden="true"></i></span>
+                                    <span class="genre-card-footer">
+                                        <span class="genre-label">RPG</span>
+                                        <i class="bi bi-arrow-right genre-arrow" aria-hidden="true"></i>
+                                    </span>
+                                </span>
+                            </button>
+                        </li>
+                        <li class="col-6 col-sm-4 col-lg-2">
+                            <button class="genre-card" type="button" data-genre-shortcut="estrategia">
+                                <img class="genre-card-image" src="./assets/imagens/jogo_estrategia.jpeg" alt="" aria-hidden="true">
+                                <span class="genre-card-content">
+                                    <span class="genre-icon"><i class="bi bi-diagram-3" aria-hidden="true"></i></span>
+                                    <span class="genre-card-footer">
+                                        <span class="genre-label">Estratégia</span>
+                                        <i class="bi bi-arrow-right genre-arrow" aria-hidden="true"></i>
+                                    </span>
+                                </span>
+                            </button>
+                        </li>
+                        <li class="col-6 col-sm-4 col-lg-2">
+                            <button class="genre-card" type="button" data-genre-shortcut="esportes">
+                                <img class="genre-card-image" src="./assets/imagens/jogo_esportes.svg" alt="" aria-hidden="true">
+                                <span class="genre-card-content">
+                                    <span class="genre-icon"><i class="bi bi-trophy" aria-hidden="true"></i></span>
+                                    <span class="genre-card-footer">
+                                        <span class="genre-label">Esportes</span>
+                                        <i class="bi bi-arrow-right genre-arrow" aria-hidden="true"></i>
+                                    </span>
+                                </span>
+                            </button>
+                        </li>
+                        <li class="col-6 col-sm-4 col-lg-2">
+                            <button class="genre-card" type="button" data-genre-shortcut="aventura">
+                                <img class="genre-card-image" src="./assets/imagens/jogo_aventura.jpeg" alt="" aria-hidden="true">
+                                <span class="genre-card-content">
+                                    <span class="genre-icon"><i class="bi bi-compass" aria-hidden="true"></i></span>
+                                    <span class="genre-card-footer">
+                                        <span class="genre-label">Aventura</span>
+                                        <i class="bi bi-arrow-right genre-arrow" aria-hidden="true"></i>
+                                    </span>
+                                </span>
+                            </button>
+                        </li>
+                        <li class="col-6 col-sm-4 col-lg-2">
+                            <button class="genre-card" type="button" data-genre-shortcut="simulacao">
+                                <img class="genre-card-image" src="./assets/imagens/card_horizontal.jpg" alt="" aria-hidden="true">
+                                <span class="genre-card-content">
+                                    <span class="genre-icon"><i class="bi bi-joystick" aria-hidden="true"></i></span>
+                                    <span class="genre-card-footer">
+                                        <span class="genre-label">Simulação</span>
+                                        <i class="bi bi-arrow-right genre-arrow" aria-hidden="true"></i>
+                                    </span>
+                                </span>
+                            </button>
+                        </li>
                     </ul>
                 </div>
-            </div>
-        </nav>
-    </header>
-    
-    <main>
-        <section class="hero" data-theme="dawn">
-            <div class="hero-night-background" aria-hidden="true"></div>
-            <button class="btn-ghost hero-theme-toggle" type="button" aria-label="Alternar para o anoitecer" aria-pressed="false">
-                <i class="bi bi-moon" aria-hidden="true"></i>
-                <span data-theme-label>Ver anoitecer</span>
-            </button>
+            </section>
 
-            <h1 class="hero-title">MERGULHE NO MELHOR DOS <span class="destaque-colorido-brasil">GAMES</span> BRASILEIROS</h1>
-            <p class="hero-description">
-                Explore novos universos, encontre talentos nacionais e descubra as histórias que estão transformando a cena brasileira.
-            </p>
-            <a class="hero-scroll-cue" href="#genres">
-                <span class="hero-scroll-cue-time">0 M</span>
-                <i class="bi bi-arrow-down" aria-hidden="true"></i>
-                <span>Role para mergulhar</span>
-            </a>
-        </section>
-
-        <section id="genres" class="section-band section-band--deep section-band--genres section-with-bubble" aria-labelledby="genres-title">
-            <div class="section-inner generos">
+            <section id="catalog" class="sessao-main game-catalog-section section-with-bubble" aria-labelledby="featured-title">
                 <header class="section-header">
                     <div class="section-heading-group">
-                        <p class="section-depth">12 M · Zona iluminada</p>
-                        <p class="section-eyebrow">Primeira imersão</p>
-                        <h2 id="genres-title">Por onde você quer explorar?</h2>
-                        <p class="section-description">Escolha uma corrente e encontre experiências que combinam com o seu jeito de jogar.</p>
+                        <p class="section-depth">29 M · Recife de descobertas</p>
+                        <h2 id="featured-title">Tesouros que vieram à superfície</h2>
+                        <p class="section-description">Produções nacionais selecionadas para você buscar, comparar e escolher com clareza.</p>
                     </div>
                 </header>
-                <ul class="generos-lista row g-3">
-                    <li class="col-12 col-sm-6 col-lg-4">
-                        <button class="genre-card" type="button"><span class="genre-icon"><i class="bi bi-controller" aria-hidden="true"></i></span><span>Ação</span><i class="bi bi-arrow-right genre-arrow" aria-hidden="true"></i></button>
-                    </li>
-                    <li class="col-12 col-sm-6 col-lg-4">
-                        <button class="genre-card" type="button"><span class="genre-icon"><i class="bi bi-shield-shaded" aria-hidden="true"></i></span><span>RPG</span><i class="bi bi-arrow-right genre-arrow" aria-hidden="true"></i></button>
-                    </li>
-                    <li class="col-12 col-sm-6 col-lg-4">
-                        <button class="genre-card" type="button"><span class="genre-icon"><i class="bi bi-diagram-3" aria-hidden="true"></i></span><span>Estratégia</span><i class="bi bi-arrow-right genre-arrow" aria-hidden="true"></i></button>
-                    </li>
-                    <li class="col-12 col-sm-6 col-lg-4">
-                        <button class="genre-card" type="button"><span class="genre-icon"><i class="bi bi-trophy" aria-hidden="true"></i></span><span>Esportes</span><i class="bi bi-arrow-right genre-arrow" aria-hidden="true"></i></button>
-                    </li>
-                    <li class="col-12 col-sm-6 col-lg-4">
-                        <button class="genre-card" type="button"><span class="genre-icon"><i class="bi bi-compass" aria-hidden="true"></i></span><span>Aventura</span><i class="bi bi-arrow-right genre-arrow" aria-hidden="true"></i></button>
-                    </li>
-                    <li class="col-12 col-sm-6 col-lg-4">
-                        <button class="genre-card" type="button"><span class="genre-icon"><i class="bi bi-joystick" aria-hidden="true"></i></span><span>Simulação</span><i class="bi bi-arrow-right genre-arrow" aria-hidden="true"></i></button>
-                    </li>
-                </ul>
-            </div>
-        </section>
 
-        <section class="sessao-main game-catalog-section section-with-bubble" aria-labelledby="featured-title">
-            <header class="section-header">
-                <div class="section-heading-group">
-                    <p class="section-depth">29 M · Recife de descobertas</p>
-                    <p class="section-eyebrow">Zona de descobertas</p>
-                    <h2 id="featured-title">Tesouros que vieram à superfície</h2>
-                    <p class="section-description">Produções nacionais selecionadas para você encontrar algo que ainda não conhece.</p>
-                </div>
-            </header>
-            <div class="catalog-controls">
-                <ul class="destaques-generos-lista" role="group" aria-label="Filtrar jogos por gênero" data-filter-group>
-                    <li>
-                        <button class="filter-chip is-selected" type="button" aria-pressed="true">Todos</button>
-                    </li>
-                    <li>
-                        <button class="filter-chip" type="button" aria-pressed="false">Ação</button>
-                    </li>
-                    <li>
-                        <button class="filter-chip" type="button" aria-pressed="false">RPG</button>
-                    </li>
-                    <li>
-                        <button class="filter-chip" type="button" aria-pressed="false">Estratégia</button>
-                    </li>
-                    <li>
-                        <button class="filter-chip" type="button" aria-pressed="false">Esportes</button>
-                    </li>
-                    <li>
-                        <button class="filter-chip" type="button" aria-pressed="false">Aventura</button>
-                    </li>
-                    <li>
-                        <button class="filter-chip" type="button" aria-pressed="false">Simulação</button>
-                    </li>
-                </ul>
-                <ul class="destaques-jogos-lista row g-3" aria-label="Jogos em destaque">
-                    <li class="col-12 col-sm-6 col-lg-4">
-                        <article class="game-card">
-                            <img src="./assets/imagens/jogo_rpg.jpeg" alt="Ecos do Destino">
-                            <div class="destaques-conteiner-card">
-                            <div>
-                                <span class="badge-genero">RPG</span>
-                            </div>
-                            <h3>Ecos do Destino</h3>
-                            <p class="game-studio"><span>Uirapuru Studio</span><span class="game-studio-separator" aria-hidden="true">•</span><span>Manaus, AM</span></p>
-                            <div class="avaliação">
-                                <span class="estrelas" aria-hidden="true">★★★★★</span>
-                                <span class="nota">4,8</span>
-                            </div>
-                            <div class="game-specs">
-                                <span class="specs-label">Compatibilidade</span>
-                            <div class="destaques-plataformas">
-                                <span class="platform-badge">PC</span>
-                                <span class="platform-badge">PS5</span>
-                            </div>
-                            </div>
-                            <div class="destaques-btns">
-                                <p>R$ 79,90</p>
-                                <button class="btn-primary btn-small" type="button">Comprar</button>
-                            </div>
-                            </div>
-                        </article>
-                    </li>
-                    <li class="col-12 col-sm-6 col-lg-4">
-                        <article class="game-card">
-                            <img src="./assets/imagens/jogo_aventura.jpeg" alt="Stellar Drift">
-                            <div class="destaques-conteiner-card">
-                            <div>
-                                <span class="badge-genero">Aventura</span>
-                            </div>
-                            <h3>Stellar Drift</h3>
-                            <p class="game-studio"><span>Lua Nova Games</span><span class="game-studio-separator" aria-hidden="true">•</span><span>Recife, PE</span></p>
-                            <div class="avaliação">
-                                <span class="estrelas" aria-hidden="true">★★★★☆</span>
-                                <span class="nota">4,3</span>
-                            </div>
-                            <div class="game-specs">
-                                <span class="specs-label">Compatibilidade</span>
-                                <div class="destaques-plataformas"><span class="platform-badge">PC</span></div>
-                            </div>
-                            <div class="destaques-btns">
-                                <p>R$ 59,90</p>
-                                <button class="btn-primary btn-small" type="button">Comprar</button>
-                            </div>
-                            </div>
-                        </article>
-                    </li>
-                    <li class="col-12 col-sm-6 col-lg-4">
-                        <article class="game-card">
-                            <img src="./assets/imagens/jogo_estrategia.jpeg" alt="Iron Throne">
-                            <div class="destaques-conteiner-card">
-                            <div>
-                                <span class="badge-genero">Estratégia</span>
-                            </div>
-                            <h3>Iron Throne</h3>
-                            <p class="game-studio"><span>Ponte Digital</span><span class="game-studio-separator" aria-hidden="true">•</span><span>Brasília, DF</span></p>
-                            <div class="avaliação">
-                                <span class="estrelas" aria-hidden="true">★★★★★</span>
-                                <span class="nota">4,9</span>
-                            </div>
-                            <div class="game-specs">
-                                <span class="specs-label">Compatibilidade</span>
-                                <div class="destaques-plataformas"><span class="platform-badge">Xbox</span></div>
-                            </div>
-                            <div class="destaques-btns">
-                                <p>R$ 49,90</p>
-                                <button class="btn-primary btn-small" type="button">Comprar</button>
-                            </div>
-                            </div>
-                        </article>
-                    </li>
-                    <li class="col-12 col-sm-6 col-lg-4">
-                        <article class="game-card">
-                            <img src="./assets/imagens/jogo_fps.jpeg" alt="Aura Strike">
-                            <div class="destaques-conteiner-card">
-                            <div>
-                                <span class="badge-genero">FPS</span>
-                            </div>
-                            <h3>Aura Strike</h3>
-                            <p class="game-studio"><span>Mata Adentro</span><span class="game-studio-separator" aria-hidden="true">•</span><span>Belém, PA</span></p>
-                            <div class="avaliação">
-                                <span class="estrelas" aria-hidden="true">★★★★☆</span>
-                                <span class="nota">4,6</span>
-                            </div>
-                            <div class="game-specs">
-                                <span class="specs-label">Compatibilidade</span>
-                                <div class="destaques-plataformas">
-                                    <span class="platform-badge">PC</span>
-                                    <span class="platform-badge">PS5</span>
-                                    <span class="platform-badge">Xbox</span>
+                <div class="catalog-controls">
+                    <div class="catalog-toolbar" role="search" aria-label="Buscar e filtrar catálogo de jogos">
+                        <div class="catalog-search-field">
+                            <label class="visually-hidden" for="catalog-search">Buscar jogos por título, estúdio ou cidade</label>
+                            <i class="bi bi-search catalog-search-icon" aria-hidden="true"></i>
+                            <input
+                                class="catalog-search-input"
+                                id="catalog-search"
+                                type="search"
+                                placeholder="Buscar por título, estúdio ou cidade..."
+                                autocomplete="off"
+                            >
+                        </div>
+                        <div class="catalog-selects">
+                            <div class="catalog-select-group">
+                                <label class="catalog-select-label" for="filter-platform">Plataforma</label>
+                                <div class="catalog-select-control">
+                                    <select class="catalog-select" id="filter-platform">
+                                        <option value="all">Todas</option>
+                                        <option value="pc">PC</option>
+                                        <option value="ps5">PS5</option>
+                                        <option value="xbox">Xbox</option>
+                                    </select>
                                 </div>
                             </div>
-                            <div class="destaques-btns">
-                                <p>R$ 99,90</p>
-                                <button class="btn-primary btn-small" type="button">Comprar</button>
+                            <div class="catalog-select-group">
+                                <label class="catalog-select-label" for="filter-price">Preço</label>
+                                <div class="catalog-select-control">
+                                    <select class="catalog-select" id="filter-price">
+                                        <option value="all">Qualquer preço</option>
+                                        <option value="under-50">Até R$ 50</option>
+                                        <option value="under-80">Até R$ 80</option>
+                                        <option value="above-80">Acima de R$ 80</option>
+                                    </select>
+                                </div>
                             </div>
-                            </div>
-                        </article>
-                    </li>
-                </ul>
-            </div>
-        </section>
-
-        <section class="sessao-main sobre-projeto section-with-bubble" aria-labelledby="about-title">
-            <img src="./assets/imagens/logo_icone.png" alt="Logo Iara Games">
-            <div>
-                <span class="sobre-projeto-badge">Nossa correnteza</span>
-                <h2 class="sobre-projeto-title" id="about-title">Há um oceano de histórias brasileiras esperando para ser descoberto</h2>
-                <p class="sobre-projeto-description">O Brasil é o país dos gamers. Está na hora de termos uma plataforma que finalmente jogue no nosso time.</p>
-                <p class="sobre-projeto-description">Nascemos com um propósito maior: democratizar o acesso aos jogos digitais no nosso país, provando que a nossa comunidade merece o melhor cenário possível. Somos uma plataforma 100% brasileira, feita de ponta a ponta para a nossa realidade. Chega de barreiras! Aqui, você tem suporte local que fala a sua língua, pagamentos diretos em Reais e uma curadoria cuidadosa, feita por gamers de verdade que compartilham da mesma paixão que você.</p>
-                <p class="sobre-projeto-description">Juntos, estamos construindo o futuro dos games no Brasil. Esta conquista é nossa. Jogue com orgulho.</p>
-            </div>
-            <button class="btn-secondary sobre-projeto-btn" type="button">Saiba mais</button>
-        </section> 
-        <section class="sessao-main game-catalog-section section-with-bubble" aria-labelledby="offers-title">
-            <header class="section-header">
-                <div class="section-heading-group">
-                    <p class="section-depth">52 M · Águas profundas</p>
-                    <p class="section-eyebrow">Achados das profundezas</p>
-                    <h2 id="offers-title">Ofertas bioluminescentes</h2>
-                    <p class="section-description">Oportunidades selecionadas que brilham por tempo limitado.</p>
-                </div>
-            </header>
-            <div>
-                <ul class="destaques-jogos-lista lista-ofertas row g-3" aria-label="Jogos em oferta">
-                    <li class="col-12 col-sm-6 col-lg-4">
-                        <article class="game-card">
-                            <img src="./assets/imagens/jogo_rpg_destaque.jpeg" alt="Cinzas de Eldoria">
-                            <div class="destaques-conteiner-card">
-                            <div>
-                                <span class="badge-genero">RPG</span>
-                            </div>
-                            <h3>Cinzas de Eldoria</h3>
-                            <div class="avaliação">
-                                <span class="estrelas" aria-hidden="true">★★★★★</span>
-                                <span class="nota">4,9</span>
-                            </div>
-                            <div class="game-specs"><span class="specs-label">Compatibilidade</span><div class="destaques-plataformas"><span class="platform-badge">PC</span><span class="platform-badge">PS5</span></div></div>
-                            <div class="destaques-btns">
-                                <p class="offer-price">R$ 39,90</p>
-                                <button class="btn-primary btn-small" type="button">Comprar</button>
-                            </div>
-                            </div>
-                        </article>
-                    </li>
-                    <li class="col-12 col-sm-6 col-lg-4">
-                        <article class="game-card">
-                            <img src="./assets/imagens/jogo_acao_destaque.jpeg" alt="Cyber Exodus">
-                            <div class="destaques-conteiner-card">
-                            <div>
-                                <span class="badge-genero">AÇÃO</span>
-                            </div>
-                            <h3>Cyber Exodus</h3>
-                            <div class="avaliação">
-                                <span class="estrelas" aria-hidden="true">★★★★★</span>
-                                <span class="nota">4,9</span>
-                            </div>
-                            <div class="game-specs"><span class="specs-label">Compatibilidade</span><div class="destaques-plataformas"><span class="platform-badge">PC</span><span class="platform-badge">PS5</span></div></div>
-                            <div class="destaques-btns">
-                                <p class="offer-price">R$ 39,90</p>
-                                <button class="btn-primary btn-small" type="button">Comprar</button>
-                            </div>
-                            </div>
-                        </article>
-                    </li>
-                    <li class="col-12 col-sm-6 col-lg-4">
-                        <article class="game-card">
-                            <img src="./assets/imagens/card_horizontal.jpg" alt="Carbon Burnout">
-                            <div class="destaques-conteiner-card">
-                            <div>
-                                <span class="badge-genero">SIMULAÇÃO</span>
-                            </div>
-                            <h3>Carbon Burnout</h3>
-                            <div class="avaliação">
-                                <span class="estrelas" aria-hidden="true">★★★★★</span>
-                                <span class="nota">4,9</span>
-                            </div>
-                            <div class="game-specs"><span class="specs-label">Compatibilidade</span><div class="destaques-plataformas"><span class="platform-badge">PC</span><span class="platform-badge">PS5</span></div></div>
-                            <div class="destaques-btns">
-                                <p class="offer-price">R$ 39,90</p>
-                                <button class="btn-primary btn-small" type="button">Comprar</button>
-                            </div>
-                            </div>
-                        </article>
-                    </li>
-                    
-                </ul>
-            </div>
-        </section>
-
-        <section class="section-band section-band--deep" aria-labelledby="newsletter-title">
-            <div class="section-inner newsletter">
-                <p class="section-eyebrow">Sinal das profundezas</p>
-                <h2 id="newsletter-title">Novas descobertas chegam até você</h2>
-                <p class="newsletter-description">Receba curadorias, lançamentos e histórias de quem cria jogos no Brasil.</p>
-                <div class="newsletter-form-container">
-                    <div class="newsletter-field">
-                        <label class="input-label" for="newsletter-email">Seu e-mail</label>
-                        <input class="input-email" id="newsletter-email" type="email" autocomplete="email" placeholder="seu@email.com">
+                        </div>
                     </div>
-                    <button class="btn-primary newsletter-btn" type="button">Inscrever-se</button>
+
+                    <div class="catalog-filter-row">
+                        <ul class="destaques-generos-lista" role="group" aria-label="Filtrar jogos por gênero" data-filter-group>
+                            <li>
+                                <button class="filter-chip is-selected" type="button" data-filter-genre="all" aria-pressed="true">Todos</button>
+                            </li>
+                            <li>
+                                <button class="filter-chip" type="button" data-filter-genre="acao" aria-pressed="false">Ação</button>
+                            </li>
+                            <li>
+                                <button class="filter-chip" type="button" data-filter-genre="rpg" aria-pressed="false">RPG</button>
+                            </li>
+                            <li>
+                                <button class="filter-chip" type="button" data-filter-genre="estrategia" aria-pressed="false">Estratégia</button>
+                            </li>
+                            <li>
+                                <button class="filter-chip" type="button" data-filter-genre="esportes" aria-pressed="false">Esportes</button>
+                            </li>
+                            <li>
+                                <button class="filter-chip" type="button" data-filter-genre="aventura" aria-pressed="false">Aventura</button>
+                            </li>
+                            <li>
+                                <button class="filter-chip" type="button" data-filter-genre="simulacao" aria-pressed="false">Simulação</button>
+                            </li>
+                        </ul>
+
+                        <div class="catalog-status-bar">
+                            <p class="catalog-results-count" id="catalog-results-count" aria-live="polite">Exibindo 4 de 4 jogos</p>
+                            <button class="btn-ghost btn-small catalog-reset-btn" type="button" id="catalog-reset" hidden>
+                                <i class="bi bi-arrow-counterclockwise" aria-hidden="true"></i>
+                                Limpar filtros
+                            </button>
+                        </div>
+                    </div>
+
+                    <ul class="destaques-jogos-lista row g-3" id="catalog-list" aria-label="Jogos em destaque">
+                        <li class="col-12 col-sm-6 col-lg-4" data-genre="rpg" data-platforms="pc,ps5" data-price="79.90" data-search="ecos do destino rpg uirapuru studio manaus">
+                            <article class="game-card">
+                                <div class="game-card-media">
+                                    <img src="./assets/imagens/jogo_rpg.jpeg" alt="Capa do jogo Ecos do Destino">
+                                </div>
+                                <div class="destaques-conteiner-card">
+                                    <div class="game-card-meta-top">
+                                        <span class="badge-genero">RPG</span>
+                                        <div class="avaliacao" aria-label="Avaliação 4,8 de 5">
+                                            <span class="estrelas" aria-hidden="true">★★★★★</span>
+                                            <span class="nota">4,8</span>
+                                        </div>
+                                    </div>
+                                    <h3>Ecos do Destino</h3>
+                                    <p class="game-studio"><span>Uirapuru Studio</span><span class="game-studio-separator" aria-hidden="true">•</span><span>Manaus, AM</span></p>
+                                    <p class="game-summary">RPG narrativo na Amazônia com combates táticos e escolhas que moldam o desfecho.</p>
+                                    <div class="game-specs">
+                                        <span class="specs-label">Compatibilidade</span>
+                                        <div class="destaques-plataformas">
+                                            <span class="platform-badge">PC</span>
+                                            <span class="platform-badge">PS5</span>
+                                        </div>
+                                    </div>
+                                    <div class="destaques-btns">
+                                        <div class="game-price-block">
+                                            <span class="price-caption">Preço</span>
+                                            <p class="game-price">R$ 79,90</p>
+                                        </div>
+                                        <div class="game-card-actions">
+                                            <a class="btn-secondary btn-small" href="./em_desenvolvimento.html" aria-label="Ver detalhes de Ecos do Destino">Ver detalhes</a>
+                                            <a class="btn-primary btn-small" href="./em_desenvolvimento.html" aria-label="Comprar Ecos do Destino">Comprar</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </article>
+                        </li>
+                        <li class="col-12 col-sm-6 col-lg-4" data-genre="aventura" data-platforms="pc" data-price="59.90" data-search="stellar drift aventura lua nova games recife">
+                            <article class="game-card">
+                                <div class="game-card-media">
+                                    <img src="./assets/imagens/jogo_aventura.jpeg" alt="Capa do jogo Stellar Drift">
+                                </div>
+                                <div class="destaques-conteiner-card">
+                                    <div class="game-card-meta-top">
+                                        <span class="badge-genero">Aventura</span>
+                                        <div class="avaliacao" aria-label="Avaliação 4,3 de 5">
+                                            <span class="estrelas" aria-hidden="true">★★★★☆</span>
+                                            <span class="nota">4,3</span>
+                                        </div>
+                                    </div>
+                                    <h3>Stellar Drift</h3>
+                                    <p class="game-studio"><span>Lua Nova Games</span><span class="game-studio-separator" aria-hidden="true">•</span><span>Recife, PE</span></p>
+                                    <p class="game-summary">Aventura espacial de exploração e sobrevivência em sistemas estelares inexplorados.</p>
+                                    <div class="game-specs">
+                                        <span class="specs-label">Compatibilidade</span>
+                                        <div class="destaques-plataformas">
+                                            <span class="platform-badge">PC</span>
+                                        </div>
+                                    </div>
+                                    <div class="destaques-btns">
+                                        <div class="game-price-block">
+                                            <span class="price-caption">Preço</span>
+                                            <p class="game-price">R$ 59,90</p>
+                                        </div>
+                                        <div class="game-card-actions">
+                                            <a class="btn-secondary btn-small" href="./em_desenvolvimento.html" aria-label="Ver detalhes de Stellar Drift">Ver detalhes</a>
+                                            <a class="btn-primary btn-small" href="./em_desenvolvimento.html" aria-label="Comprar Stellar Drift">Comprar</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </article>
+                        </li>
+                        <li class="col-12 col-sm-6 col-lg-4" data-genre="estrategia" data-platforms="xbox" data-price="49.90" data-search="iron throne estrategia ponte digital brasilia">
+                            <article class="game-card">
+                                <div class="game-card-media">
+                                    <img src="./assets/imagens/jogo_estrategia.jpeg" alt="Capa do jogo Iron Throne">
+                                </div>
+                                <div class="destaques-conteiner-card">
+                                    <div class="game-card-meta-top">
+                                        <span class="badge-genero">Estratégia</span>
+                                        <div class="avaliacao" aria-label="Avaliação 4,9 de 5">
+                                            <span class="estrelas" aria-hidden="true">★★★★★</span>
+                                            <span class="nota">4,9</span>
+                                        </div>
+                                    </div>
+                                    <h3>Iron Throne</h3>
+                                    <p class="game-studio"><span>Ponte Digital</span><span class="game-studio-separator" aria-hidden="true">•</span><span>Brasília, DF</span></p>
+                                    <p class="game-summary">Estratégia em turnos com gestão de reinos, alianças políticas e batalhas de cerco.</p>
+                                    <div class="game-specs">
+                                        <span class="specs-label">Compatibilidade</span>
+                                        <div class="destaques-plataformas">
+                                            <span class="platform-badge">Xbox</span>
+                                        </div>
+                                    </div>
+                                    <div class="destaques-btns">
+                                        <div class="game-price-block">
+                                            <span class="price-caption">Preço</span>
+                                            <p class="game-price">R$ 49,90</p>
+                                        </div>
+                                        <div class="game-card-actions">
+                                            <a class="btn-secondary btn-small" href="./em_desenvolvimento.html" aria-label="Ver detalhes de Iron Throne">Ver detalhes</a>
+                                            <a class="btn-primary btn-small" href="./em_desenvolvimento.html" aria-label="Comprar Iron Throne">Comprar</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </article>
+                        </li>
+                        <li class="col-12 col-sm-6 col-lg-4" data-genre="acao" data-platforms="pc,ps5,xbox" data-price="99.90" data-search="aura strike fps acao mata adentro belem">
+                            <article class="game-card">
+                                <div class="game-card-media">
+                                    <img src="./assets/imagens/jogo_fps.jpeg" alt="Capa do jogo Aura Strike">
+                                </div>
+                                <div class="destaques-conteiner-card">
+                                    <div class="game-card-meta-top">
+                                        <span class="badge-genero">FPS</span>
+                                        <div class="avaliacao" aria-label="Avaliação 4,6 de 5">
+                                            <span class="estrelas" aria-hidden="true">★★★★☆</span>
+                                            <span class="nota">4,6</span>
+                                        </div>
+                                    </div>
+                                    <h3>Aura Strike</h3>
+                                    <p class="game-studio"><span>Mata Adentro</span><span class="game-studio-separator" aria-hidden="true">•</span><span>Belém, PA</span></p>
+                                    <p class="game-summary">FPS competitivo de ritmo rápido com arenas inspiradas em metrópoles brasileiras.</p>
+                                    <div class="game-specs">
+                                        <span class="specs-label">Compatibilidade</span>
+                                        <div class="destaques-plataformas">
+                                            <span class="platform-badge">PC</span>
+                                            <span class="platform-badge">PS5</span>
+                                            <span class="platform-badge">Xbox</span>
+                                        </div>
+                                    </div>
+                                    <div class="destaques-btns">
+                                        <div class="game-price-block">
+                                            <span class="price-caption">Preço</span>
+                                            <p class="game-price">R$ 99,90</p>
+                                        </div>
+                                        <div class="game-card-actions">
+                                            <a class="btn-secondary btn-small" href="./em_desenvolvimento.html" aria-label="Ver detalhes de Aura Strike">Ver detalhes</a>
+                                            <a class="btn-primary btn-small" href="./em_desenvolvimento.html" aria-label="Comprar Aura Strike">Comprar</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </article>
+                        </li>
+                    </ul>
+
+                    <div class="catalog-empty" id="catalog-empty" hidden>
+                        <i class="bi bi-compass catalog-empty-icon" aria-hidden="true"></i>
+                        <h3>Nenhum jogo encontrado nessa corrente</h3>
+                        <p>Tente ajustar o termo de busca ou remover alguns filtros para voltar a ver todos os destaques.</p>
+                        <button class="btn-secondary" type="button" id="catalog-empty-reset">Mostrar todos os jogos</button>
+                    </div>
+                </div>
+            </section>
+
+            <section id="about" class="sessao-main sobre-projeto section-with-bubble" aria-labelledby="about-title">
+                <div class="sobre-projeto-texto">
+                    <span class="sobre-projeto-badge">Nossa correnteza</span>
+                    <h2 class="sobre-projeto-title" id="about-title">Há um oceano de histórias brasileiras esperando para ser descoberto</h2>
+                    <p class="sobre-projeto-description">O Brasil é o país dos gamers. Está na hora de termos uma plataforma que finalmente jogue no nosso time.</p>
+                    <p class="sobre-projeto-description">Nascemos com um propósito maior: democratizar o acesso aos jogos digitais no nosso país, provando que a nossa comunidade merece o melhor cenário possível. Somos uma plataforma 100% brasileira, feita de ponta a ponta para a nossa realidade. Chega de barreiras! Aqui, você tem suporte local que fala a sua língua, pagamentos diretos em Reais e uma curadoria cuidadosa, feita por gamers de verdade que compartilham da mesma paixão que você.</p>
+                    <p class="sobre-projeto-description">Juntos, estamos construindo o futuro dos games no Brasil. Esta conquista é nossa. Jogue com orgulho.</p>
+                </div>
+                <img src="./assets/imagens/logo_icone.png" alt="Ícone da marca Iara Games">
+                <a class="btn-secondary sobre-projeto-btn" href="./em_desenvolvimento.html">Saiba mais</a>
+            </section>
+
+            <section id="offers" class="sessao-main game-catalog-section section-with-bubble" aria-labelledby="offers-title">
+                <header class="section-header">
+                    <div class="section-heading-group">
+                        <p class="section-depth">52 M · Águas profundas</p>
+                        <h2 id="offers-title">Ofertas bioluminescentes</h2>
+                        <p class="section-description">Oportunidades selecionadas que brilham por tempo limitado.</p>
+                    </div>
+                </header>
+                <div>
+                    <ul class="destaques-jogos-lista lista-ofertas row g-3" aria-label="Jogos em oferta">
+                        <li class="col-12 col-sm-6 col-lg-4">
+                            <article class="game-card game-card--offer">
+                                <div class="game-card-media">
+                                    <img src="./assets/imagens/jogo_rpg_destaque.jpeg" alt="Capa do jogo Cinzas de Eldoria">
+                                </div>
+                                <div class="destaques-conteiner-card">
+                                    <div class="game-card-meta-top">
+                                        <span class="badge-genero">RPG</span>
+                                        <div class="avaliacao" aria-label="Avaliação 4,9 de 5">
+                                            <span class="estrelas" aria-hidden="true">★★★★★</span>
+                                            <span class="nota">4,9</span>
+                                        </div>
+                                    </div>
+                                    <h3>Cinzas de Eldoria</h3>
+                                    <p class="game-summary">Aventura de fantasia sombria com exploração de ruínas e sistema de magias elementais.</p>
+                                    <div class="game-specs">
+                                        <span class="specs-label">Compatibilidade</span>
+                                        <div class="destaques-plataformas">
+                                            <span class="platform-badge">PC</span>
+                                            <span class="platform-badge">PS5</span>
+                                        </div>
+                                    </div>
+                                    <div class="destaques-btns">
+                                        <div class="game-price-block">
+                                            <span class="price-caption price-caption--offer">Oferta especial</span>
+                                            <p class="game-price offer-price">R$ 39,90</p>
+                                        </div>
+                                        <div class="game-card-actions">
+                                            <a class="btn-secondary btn-small" href="./em_desenvolvimento.html" aria-label="Ver detalhes de Cinzas de Eldoria">Ver detalhes</a>
+                                            <a class="btn-primary btn-small" href="./em_desenvolvimento.html" aria-label="Comprar Cinzas de Eldoria">Comprar</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </article>
+                        </li>
+                        <li class="col-12 col-sm-6 col-lg-4">
+                            <article class="game-card game-card--offer">
+                                <div class="game-card-media">
+                                    <img src="./assets/imagens/jogo_acao_destaque.jpeg" alt="Capa do jogo Cyber Exodus">
+                                </div>
+                                <div class="destaques-conteiner-card">
+                                    <div class="game-card-meta-top">
+                                        <span class="badge-genero">AÇÃO</span>
+                                        <div class="avaliacao" aria-label="Avaliação 4,9 de 5">
+                                            <span class="estrelas" aria-hidden="true">★★★★★</span>
+                                            <span class="nota">4,9</span>
+                                        </div>
+                                    </div>
+                                    <h3>Cyber Exodus</h3>
+                                    <p class="game-summary">Ação futurista com combate fluido em distritos submersos e trilha eletrônica.</p>
+                                    <div class="game-specs">
+                                        <span class="specs-label">Compatibilidade</span>
+                                        <div class="destaques-plataformas">
+                                            <span class="platform-badge">PC</span>
+                                            <span class="platform-badge">PS5</span>
+                                        </div>
+                                    </div>
+                                    <div class="destaques-btns">
+                                        <div class="game-price-block">
+                                            <span class="price-caption price-caption--offer">Oferta especial</span>
+                                            <p class="game-price offer-price">R$ 39,90</p>
+                                        </div>
+                                        <div class="game-card-actions">
+                                            <a class="btn-secondary btn-small" href="./em_desenvolvimento.html" aria-label="Ver detalhes de Cyber Exodus">Ver detalhes</a>
+                                            <a class="btn-primary btn-small" href="./em_desenvolvimento.html" aria-label="Comprar Cyber Exodus">Comprar</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </article>
+                        </li>
+                        <li class="col-12 col-sm-6 col-lg-4">
+                            <article class="game-card game-card--offer">
+                                <div class="game-card-media">
+                                    <img src="./assets/imagens/card_horizontal.jpg" alt="Capa do jogo Carbon Burnout">
+                                </div>
+                                <div class="destaques-conteiner-card">
+                                    <div class="game-card-meta-top">
+                                        <span class="badge-genero">SIMULAÇÃO</span>
+                                        <div class="avaliacao" aria-label="Avaliação 4,9 de 5">
+                                            <span class="estrelas" aria-hidden="true">★★★★★</span>
+                                            <span class="nota">4,9</span>
+                                        </div>
+                                    </div>
+                                    <h3>Carbon Burnout</h3>
+                                    <p class="game-summary">Simulação de corridas de rua noturnas com física realista e personalização completa.</p>
+                                    <div class="game-specs">
+                                        <span class="specs-label">Compatibilidade</span>
+                                        <div class="destaques-plataformas">
+                                            <span class="platform-badge">PC</span>
+                                            <span class="platform-badge">PS5</span>
+                                        </div>
+                                    </div>
+                                    <div class="destaques-btns">
+                                        <div class="game-price-block">
+                                            <span class="price-caption price-caption--offer">Oferta especial</span>
+                                            <p class="game-price offer-price">R$ 39,90</p>
+                                        </div>
+                                        <div class="game-card-actions">
+                                            <a class="btn-secondary btn-small" href="./em_desenvolvimento.html" aria-label="Ver detalhes de Carbon Burnout">Ver detalhes</a>
+                                            <a class="btn-primary btn-small" href="./em_desenvolvimento.html" aria-label="Comprar Carbon Burnout">Comprar</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </article>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+            <section id="newsletter" class="section-band section-band--deep" aria-labelledby="newsletter-title">
+                <div class="section-inner newsletter">
+                    <p class="section-eyebrow">Sinal das profundezas</p>
+                    <h2 id="newsletter-title">Novas descobertas chegam até você</h2>
+                    <p class="newsletter-description">Receba curadorias, lançamentos e histórias de quem cria jogos no Brasil.</p>
+                    <form class="newsletter-form-container" id="newsletter-form" novalidate>
+                        <div class="newsletter-field">
+                            <label class="input-label" for="newsletter-email">Seu e-mail</label>
+                            <input
+                                class="input-email"
+                                id="newsletter-email"
+                                type="email"
+                                autocomplete="email"
+                                placeholder="seu@email.com"
+                                aria-describedby="newsletter-feedback"
+                                required
+                            >
+                        </div>
+                        <button class="btn-primary newsletter-btn" type="submit">Inscrever-se</button>
+                    </form>
+                    <p class="newsletter-feedback" id="newsletter-feedback" role="status" aria-live="polite" hidden></p>
+                </div>
+            </section>
+        </main>
+
+        <footer class="section-band section-band--deep footer">
+            <div class="section-inner footer-content">
+                <div class="container-logo">
+                    <img src="./assets/imagens/logotipo.png" alt="Logotipo Iara Games">
+                </div>
+                <p>Uma plataforma que surgiu para iluminar o universo dos jogos digitais no Brasil.</p>
+                <ul class="lista-midias">
+                    <li><a href="./em_desenvolvimento.html" aria-label="Facebook da Iara Games"><i class="bi bi-facebook" aria-hidden="true"></i></a></li>
+                    <li><a href="./em_desenvolvimento.html" aria-label="Instagram da Iara Games"><i class="bi bi-instagram" aria-hidden="true"></i></a></li>
+                    <li><a href="./em_desenvolvimento.html" aria-label="X da Iara Games"><i class="bi bi-twitter-x" aria-hidden="true"></i></a></li>
+                </ul>
+                <div class="copy-container">
+                    <p>© 2026 Iara Games. Todos os direitos reservados. CNPJ 00.000.000/0001-00</p>
+                    <p>Desenvolvido com 💚 no Brasil</p>
                 </div>
             </div>
-        </section>
-    </main>
-    <footer class="section-band section-band--deep footer">
-        <div class="section-inner footer-content">
-            <div class="container-logo">
-                <img src="./assets/imagens/logotipo.png" alt="Bandeira do Brasil">
-            </div>
-            <!-- Mensagem incentivadora do proposito da marca -->
-            <p>Uma plataforma que surgiu para iluminar o universo dos jogos digitais no Brasil.</p>
-            <!-- icones de rede sociais -->
-            <ul class="lista-midias">
-                <li><a href="./em_desenvolvimento.html" aria-label="Facebook da Iara Games"><i class="bi bi-facebook" aria-hidden="true"></i></a></li>
-                <li><a href="./em_desenvolvimento.html" aria-label="Instagram da Iara Games"><i class="bi bi-instagram" aria-hidden="true"></i></a></li>
-                <li><a href="./em_desenvolvimento.html" aria-label="X da Iara Games"><i class="bi bi-twitter-x" aria-hidden="true"></i></a></li>
-            </ul>
-            <div class="copy-container">
-                <p>© 2026 Iara Games. Todos os direitos reservados. CNPJ 00.000.000/0001-00</p>
-                <p>Desenvolvido com 💚 no Brasil</p>
-            </div>
-        </div>
-    </footer>
+        </footer>
     </div>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
-    <script src="./assets/home.js" defer></script>
 </body>
 </html>

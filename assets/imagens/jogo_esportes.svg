@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b4658"/>
+      <stop offset="52%" stop-color="#161533"/>
+      <stop offset="100%" stop-color="#0d0b18"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="42%" r="45%">
+      <stop offset="0%" stop-color="#23e067" stop-opacity="0.38"/>
+      <stop offset="65%" stop-color="#2e2285" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0d0b18" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pitch" x1="200" y1="220" x2="200" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#23e067" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#0d2416" stop-opacity="0.85"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <rect width="400" height="400" fill="url(#glow)"/>
+
+  <!-- Stadium floodlight beams -->
+  <polygon points="40,0 130,0 215,240 95,240" fill="#23e067" fill-opacity="0.06"/>
+  <polygon points="360,0 270,0 185,240 305,240" fill="#facc15" fill-opacity="0.06"/>
+
+  <!-- Stadium arch -->
+  <path d="M24 215 C90 120, 310 120, 376 215" stroke="#4738aa" stroke-width="3" stroke-opacity="0.55"/>
+  <path d="M56 225 C115 152, 285 152, 344 225" stroke="#23e067" stroke-width="2" stroke-opacity="0.4"/>
+
+  <!-- Perspective pitch -->
+  <polygon points="55,245 345,245 400,400 0,400" fill="url(#pitch)"/>
+  <line x1="55" y1="245" x2="345" y2="245" stroke="#23e067" stroke-width="2" stroke-opacity="0.65"/>
+  <line x1="200" y1="245" x2="200" y2="400" stroke="#23e067" stroke-width="1.5" stroke-opacity="0.35"/>
+  <ellipse cx="200" cy="308" rx="68" ry="22" stroke="#23e067" stroke-width="2" stroke-opacity="0.5"/>
+
+  <!-- Dynamic stylized ball -->
+  <circle cx="200" cy="175" r="54" fill="#161533" stroke="#23e067" stroke-width="3"/>
+  <circle cx="200" cy="175" r="46" stroke="#facc15" stroke-width="1.5" stroke-opacity="0.55" stroke-dasharray="10 8"/>
+  <polygon points="200,145 222,161 214,187 186,187 178,161" fill="#23e067" fill-opacity="0.22" stroke="#23e067" stroke-width="2"/>
+  <line x1="200" y1="145" x2="200" y2="122" stroke="#23e067" stroke-width="2"/>
+  <line x1="222" y1="161" x2="248" y2="152" stroke="#23e067" stroke-width="2"/>
+  <line x1="214" y1="187" x2="232" y2="212" stroke="#23e067" stroke-width="2"/>
+  <line x1="186" y1="187" x2="168" y2="212" stroke="#23e067" stroke-width="2"/>
+  <line x1="178" y1="161" x2="152" y2="152" stroke="#23e067" stroke-width="2"/>
+
+  <!-- Motion trails -->
+  <path d="M98 158 L134 158" stroke="#facc15" stroke-width="3" stroke-linecap="round"/>
+  <path d="M84 176 L130 176" stroke="#23e067" stroke-width="3" stroke-linecap="round"/>
+  <path d="M108 194 L136 194" stroke="#facc15" stroke-width="2" stroke-linecap="round" stroke-opacity="0.7"/>
+</svg>

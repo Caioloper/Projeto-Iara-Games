@@ -74,7 +74,7 @@ body {
   min-height: calc(100svh - var(--altura-cabecalho-conta));
   padding: var(--space-2xl) var(--content-gutter);
   background-color: var(--color-bg-canvas);
-  background-image: url("../../imagens/fundo_oceano.jpg");
+  background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url("../../imagens/fundo_oceano.jpg");
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;

@@ -1,9 +1,9 @@
-# 🎮 Iara Games — Sprint 3
+# 🎮 Iara Games — Sprint 4
 
 > **Descubra jogos incríveis criados por desenvolvedoras brasileiras.**  
 > Da cena indie ao estúdio emergente — ampliando a visibilidade e conectando a cultura gamer nacional.
 
-![Status](https://img.shields.io/badge/status-Sprint%203%20Conclu%C3%ADda-brightgreen)
+![Status](https://img.shields.io/badge/status-Sprint%204%20Conclu%C3%ADda-brightgreen)
 ![Projeto](https://img.shields.io/badge/projeto-Acad%C3%AAmico-blueviolet)
 ![FIAP](https://img.shields.io/badge/FIAP-Web%20Design-orange)
 
@@ -13,7 +13,7 @@
 
 A **Iara Games** é uma plataforma digital de distribuição e venda de jogos criada para fortalecer a indústria brasileira de games. O projeto se estrutura em três pilares fundamentais:
 
-* 🔍 **Descobrir:** Facilidade na localização de títulos nacionais com curadoria e filtros inteligentes.
+* 🔍 **Descobrir:** Facilidade na localização de títulos nacionais com curadoria e controles de busca e filtro.
 * 📂 **Organizar:** Navegação clara, intuitiva e acessível para uma experiência fluida.
 * 🇧🇷 **Valorizar:** Espaço e reconhecimento para pequenos estúdios e desenvolvedores locais.
 
@@ -35,9 +35,13 @@ A **Iara Games** é uma plataforma digital de distribuição e venda de jogos cr
 ### 🟣 Sprint 3 (Protótipo & Responsividade)
 * **Visual:** Home aproximada do protótipo, com nova composição da hero, atmosfera oceânica, profundidades e textos das seções.
 * **Catálogo:** Cards de gêneros, destaques e ofertas redimensionados sem perder os jogos e conteúdos já existentes.
-* **Interação:** Hero com alternância entre amanhecer e anoitecer, incluindo transição suave e controle acessível.
 * **Responsividade:** Header com menu hamburguer em telas menores, mantendo Loja e Criar conta dentro do menu mobile.
 * **Bootstrap:** Utilizado na estrutura responsiva, grid, collapse, dropdowns e ícones; a identidade visual continua nos tokens e CSS customizados.
+
+### 🔴 Sprint 4 (Lean UX & Refinamento do Protótipo)
+* **Lean UX Canvas:** Preenchido como objetivo central da sprint, para organizar o entendimento do projeto e orientar as próximas decisões.
+* **Análise de interação:** Registramos problemas encontrados no protótipo, como proposta de valor pouco clara na hero, contraste e legibilidade, CTAs pouco explícitos e hierarquia/ordem de conteúdo.
+* **Refinamento visual:** Ajustamos alinhamentos e composição da Home, a apresentação dos controles do catálogo e a consistência visual das páginas de login, cadastro e suporte.
 
 ---
 
@@ -82,15 +86,33 @@ O projeto priorizou boas práticas de acessibilidade e inclusão digital:
 ## 📂 Arquitetura do Repositório
 
 ```text
-├── index.html        # Página Principal (Home)
-├── suporte.html      # Central de Ajuda e Tickets
-├── criar_conta.html  # Formulários de Cadastro / Login
+├── index.html        # Página principal (Home)
+├── login.html        # Página de login
+├── criar_conta.html  # Página de cadastro
+├── suporte.html      # Central de ajuda e tickets
+├── Lean UX Canvas V2 - Iara Games.csv  # Problemas de interação identificados
 ├── assets/
 │   ├── estilos/      # Estilos, tokens e páginas específicas
-│   ├── imagens/      # Imagens e recursos visuais
-│   └── home.js       # Filtros e alternância da hero
+│   └── imagens/      # Imagens e recursos visuais
 └── comparacao-prototipo.md
 ```
+
+## 👀 Como visualizar o protótipo
+
+O protótipo é feito com HTML e CSS, usa Bootstrap via CDN e não precisa de instalação local de dependências nem de etapa de build.
+
+1. Abra a pasta do projeto no VS Code ou no Explorador de Arquivos.
+2. Abra `index.html` diretamente no navegador para ver a página inicial e navegar pelas telas.
+
+Como alternativa, inicie um servidor estático na pasta raiz do projeto:
+
+```bash
+python -m http.server 8000
+```
+
+No Windows, também é possível usar `py -m http.server 8000`. Depois, acesse [http://localhost:8000](http://localhost:8000). Para encerrar o servidor, pressione `Ctrl+C` no terminal.
+
+O protótipo é visual: busca, filtros e alternância de tema não aplicam mudanças, e os formulários não estão conectados a um backend. O menu mobile e o menu da conta usam os componentes JavaScript do Bootstrap. É necessária conexão com a internet para carregar Bootstrap, ícones e fontes hospedados em CDNs.
 
 ## 🔗 Links Oficiais do Projeto
 

@@ -43,10 +43,11 @@
      COLORS — TEXT
      ======================================== */
 
-  --color-text-primary: #e8e6d9;;
+  --color-text-primary: #e8e6d9;
   --color-text-secondary: #aab3c2;
   --color-text-muted: #77849a;
   --color-text-brand: #23e067;
+  --color-text-depth: rgba(179, 242, 240, 0.88);
   --color-text-colorful-brazil: linear-gradient(90deg, #23E067 8%, #8FF06F 32%, #F3E500 72%);
 
   /* ========================================
@@ -191,7 +192,8 @@
      ======================================== */
 
   --shadow-surface: 0 1.5rem 4rem rgba(3, 2, 10, 0.28);
-  --shadow-focus: 0 0 0 0.1875rem rgba(35, 224, 103, 0.3);
+  --shadow-card-hover: 0 1.75rem 4.25rem rgba(3, 2, 10, 0.42), 0 0 2.25rem rgba(35, 224, 103, 0.12);
+  --shadow-focus: 0 0 0 0.1875rem rgba(35, 224, 103, 0.35);
   --glow-brand: 0 0 3rem rgba(35, 224, 103, 0.14);
 
   /* ========================================

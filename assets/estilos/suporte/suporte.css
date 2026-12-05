@@ -136,7 +136,7 @@ body {
     background-color: var(--color-bg-canvas);
     color: var(--color-text-primary);
     font-family: var(--font-family-body);
-    background-image: url('../../imagens/fundo_oceano.jpg');
+    background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url('../../imagens/fundo_oceano.jpg');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -192,7 +192,7 @@ body {
 
 .card {
     background-color: var(--color-bg-canvas);
-    border: var(--border-width-default) solid var(--color-border-default);
+    border: 1px solid #1f86ac;
     border-radius: var(--radius-md);
     padding: var(--space-xl);
     text-align: left;
@@ -298,7 +298,7 @@ body {
     padding: var(--space-xl);
     border-radius: var(--radius-lg);
     background: var(--color-bg-canvas);
-    border: 1px solid var(--color-border-subtle);
+    border: 1px solid #1f86ac;
     box-shadow: var(--shadow-surface);
     display: flex;
     flex-direction: column;
@@ -316,7 +316,7 @@ body {
 
 .contato:hover,
 .formulario:hover {
-    border-color: var(--color-border-default);
+    border-color: #1f86ac;
     box-shadow: var(--shadow-surface), var(--glow-brand);
 }
 
@@ -362,7 +362,7 @@ body {
     align-items: flex-start;
     gap: var(--space-md);
     padding: var(--space-md);
-    border: 1px solid var(--color-border-subtle);
+    border: 1px solid #1f86ac;
     border-radius: var(--radius-md);
     background: var(--color-bg-deep);
 }
